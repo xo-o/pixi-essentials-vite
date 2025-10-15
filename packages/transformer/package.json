@@ -1,0 +1,57 @@
+{
+  "name": "@pixi-essentials/transformer",
+  "version": "3.0.4",
+  "description": "Interactive display-object to edit the transformation matrices of display-objects",
+  "main": "src/index.ts",
+  "module": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "rollup -c node_modules/@pixi-build-tools/rollup-configurator/index.js --silent",
+    "build:types": "rm -rf compile && tsc && api-extractor run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SukantPal/pixi-essentials.git"
+  },
+  "keywords": [
+    "pixijs",
+    "transfomer",
+    "konva-transformer"
+  ],
+  "author": "Shukant K. Pal <shukantpal@outlook.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/SukantPal/pixi-essentials/issues"
+  },
+  "homepage": "https://github.com/SukantPal/pixi-essentials#readme",
+  "files": [
+    "lib",
+    "dist",
+    "index.d.ts"
+  ],
+  "dependencies": {
+    "@pixi-essentials/bounds": "workspace:*",
+    "@pixi-essentials/object-pool": "workspace:*"
+  },
+  "peerDependencies": {
+    "@pixi/core": "^7.0.0",
+    "@pixi/display": "^7.0.0",
+    "@pixi/events": "^7.0.0",
+    "@pixi/graphics": "^7.0.0",
+    "@pixi/math": "^7.0.0"
+  },
+  "devDependencies": {
+    "@pixi-build-tools/rollup-configurator": "^1.0.10",
+    "eslint": "~7.7.0",
+    "rollup": "~2.27.0",
+    "@microsoft/api-extractor": "~7.47.9",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "tslib": "~2.0.1",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.5",
+    "vite-plugin-dts": "^4.5.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
